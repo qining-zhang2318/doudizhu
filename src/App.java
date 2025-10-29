@@ -1,0 +1,9 @@
+import game.GameJFrame;
+import game.LoginJFrame;
+
+public class App {
+    public static void main(String[] args) {
+
+        new GameJFrame();
+    }
+}
